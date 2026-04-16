@@ -1,0 +1,93 @@
+import { useState } from 'react';
+import { Menu, X } from 'lucide-react';
+
+export default function MobileNav() {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const toggleMenu = () => {
+    setIsOpen(!isOpen);
+  };
+
+  const closeMenu = () => {
+    setIsOpen(false);
+  };
+
+  return (
+    <div className="md:hidden">
+      <button
+        onClick={toggleMenu}
+        className="p-2 hover:bg-secondary rounded-lg transition-colors"
+        aria-label="Toggle menu"
+      >
+        {isOpen ? (
+          <X className="w-6 h-6 text-foreground" />
+        ) : (
+          <Menu className="w-6 h-6 text-foreground" />
+        )}
+      </button>
+
+      {isOpen && (
+        <div className="absolute top-16 left-0 right-0 bg-card border-b border-border shadow-lg">
+          <div className="container-max py-4 flex flex-col gap-4">
+            <a
+              href="/#hero"
+              onClick={closeMenu}
+              className="text-foreground hover:text-blue-500 transition-colors py-2"
+            >
+              Home
+            </a>
+            <a
+              href="/about#about"
+              onClick={closeMenu}
+              className="text-foreground hover:text-blue-500 transition-colors py-2"
+            >
+              About
+            </a>
+            <a
+              href="/services#services"
+              onClick={closeMenu}
+              className="text-foreground hover:text-blue-500 transition-colors py-2"
+            >
+              Services
+            </a>
+            <a
+              href="/projects#projects"
+              onClick={closeMenu}
+              className="text-foreground hover:text-blue-500 transition-colors py-2"
+            >
+              Projects
+            </a>
+            <a
+              href="/pricing"
+              onClick={closeMenu}
+              className="text-foreground hover:text-blue-500 transition-colors py-2"
+            >
+              Pricing
+            </a>
+            <a
+              href="/faq"
+              onClick={closeMenu}
+              className="text-foreground hover:text-blue-500 transition-colors py-2"
+            >
+              FAQ
+            </a>
+            <a
+              href="/contact#contact"
+              onClick={closeMenu}
+              className="text-foreground hover:text-blue-500 transition-colors py-2"
+            >
+              Contact
+            </a>
+            <a
+              href="/contact#contact"
+              onClick={closeMenu}
+              className="btn-gradient block text-center mt-2"
+            >
+              Hire Me
+            </a>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

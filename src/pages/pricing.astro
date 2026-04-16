@@ -1,0 +1,257 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Check, X } from 'lucide-react';
+---
+
+<BaseLayout title="Pricing & Packages - Ravana Tech">
+  <!-- Hero Section -->
+  <section class="section-padding bg-gradient-to-b from-background to-card">
+    <div class="container-max">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6 text-center">Simple, Transparent Pricing</h1>
+      <p class="text-lg text-muted-foreground text-center max-w-2xl mx-auto">
+        Flexible packages for projects of all sizes. Not seeing what you need? Let's discuss a custom solution.
+      </p>
+    </div>
+  </section>
+
+  <!-- Pricing Tiers -->
+  <section class="section-padding bg-card">
+    <div class="container-max">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <!-- Starter Package -->
+        <div class="bg-background rounded-lg border-2 border-border p-8 flex flex-col">
+          <h3 class="text-2xl font-bold mb-2 text-foreground">Starter</h3>
+          <p class="text-muted-foreground mb-6">Perfect for small projects and MVP</p>
+
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-foreground">$500</span>
+            <span class="text-muted-foreground ml-2">starting at</span>
+          </div>
+
+          <ul class="space-y-4 mb-8 flex-grow">
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Simple website (5-10 pages)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Contact form integration</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Mobile responsive design</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Basic SEO optimization</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-green-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">1 month free support</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <X class="w-5 h-5 text-muted-foreground mt-0.5 flex-shrink-0" />
+              <span class="text-muted-foreground">E-commerce functionality</span>
+            </li>
+          </ul>
+
+          <a href="/contact#contact" class="btn-gradient-outline w-full text-center">
+            Get Started
+          </a>
+        </div>
+
+        <!-- Professional Package (Featured) -->
+        <div class="bg-background rounded-lg border-2 border-blue-500 p-8 flex flex-col relative transform md:scale-105">
+          <div class="absolute top-0 right-0 bg-blue-500 text-white px-4 py-1 rounded-bl-lg rounded-tr-lg text-sm font-semibold">
+            Most Popular
+          </div>
+
+          <h3 class="text-2xl font-bold mb-2 text-foreground mt-4">Professional</h3>
+          <p class="text-muted-foreground mb-6">Ideal for growing businesses</p>
+
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-foreground">$1,500</span>
+            <span class="text-muted-foreground ml-2">starting at</span>
+          </div>
+
+          <ul class="space-y-4 mb-8 flex-grow">
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Full-featured website or app</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Dashboard or admin panel</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Custom API integration</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Payment integration</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Advanced SEO optimization</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">3 months free support</span>
+            </li>
+          </ul>
+
+          <a href="/contact#contact" class="btn-gradient w-full text-center">
+            Let's Talk
+          </a>
+        </div>
+
+        <!-- Enterprise Package -->
+        <div class="bg-background rounded-lg border-2 border-border p-8 flex flex-col">
+          <h3 class="text-2xl font-bold mb-2 text-foreground">Enterprise</h3>
+          <p class="text-muted-foreground mb-6">For complex, large-scale projects</p>
+
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-foreground">Custom</span>
+            <span class="text-muted-foreground ml-2">pricing</span>
+          </div>
+
+          <ul class="space-y-4 mb-8 flex-grow">
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Fully custom application</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Multiple integrations</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Scalable architecture</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Team collaboration</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Ongoing maintenance</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <Check class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Priority support (24/7)</span>
+            </li>
+          </ul>
+
+          <a href="/contact#contact" class="btn-gradient-outline w-full text-center">
+            Contact Me
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Services -->
+  <section class="section-padding bg-background">
+    <div class="container-max">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Additional Services</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <!-- UI/UX Design -->
+        <div class="bg-card rounded-lg p-8 border border-border">
+          <h3 class="text-xl font-bold mb-4 text-foreground">UI/UX Design</h3>
+          <div class="space-y-3 mb-6">
+            <div>
+              <p class="font-semibold text-foreground">Wireframing & Prototyping</p>
+              <p class="text-muted-foreground text-sm">$300 - $800</p>
+            </div>
+            <div>
+              <p class="font-semibold text-foreground">Complete Design System</p>
+              <p class="text-muted-foreground text-sm">$500 - $1,500</p>
+            </div>
+            <div>
+              <p class="font-semibold text-foreground">Interactive Mockups</p>
+              <p class="text-muted-foreground text-sm">$400 - $1,000</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Optimization & Maintenance -->
+        <div class="bg-card rounded-lg p-8 border border-border">
+          <h3 class="text-xl font-bold mb-4 text-foreground">Optimization & Support</h3>
+          <div class="space-y-3 mb-6">
+            <div>
+              <p class="font-semibold text-foreground">Performance Audit</p>
+              <p class="text-muted-foreground text-sm">$200 - $500</p>
+            </div>
+            <div>
+              <p class="font-semibold text-foreground">Monthly Maintenance</p>
+              <p class="text-muted-foreground text-sm">$100 - $300/month</p>
+            </div>
+            <div>
+              <p class="font-semibold text-foreground">Code Refactoring</p>
+              <p class="text-muted-foreground text-sm">$50 - $100/hour</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-padding bg-card">
+    <div class="container-max max-w-3xl">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Pricing Questions</h2>
+
+      <div class="space-y-6">
+        <div class="bg-background rounded-lg p-6 border border-border">
+          <h3 class="text-lg font-bold text-foreground mb-2">Do you offer custom pricing?</h3>
+          <p class="text-muted-foreground">
+            Absolutely! Every project is unique. The prices above are starting points. Once I understand your requirements, I can provide an accurate quote.
+          </p>
+        </div>
+
+        <div class="bg-background rounded-lg p-6 border border-border">
+          <h3 class="text-lg font-bold text-foreground mb-2">What about project timelines?</h3>
+          <p class="text-muted-foreground">
+            Timelines vary based on project complexity. A simple website might take 2-4 weeks, while complex applications could take 2-3 months or more. We'll discuss this in detail during the planning phase.
+          </p>
+        </div>
+
+        <div class="bg-background rounded-lg p-6 border border-border">
+          <h3 class="text-lg font-bold text-foreground mb-2">Do you offer payment plans?</h3>
+          <p class="text-muted-foreground">
+            Yes! For larger projects, I typically structure payments as: 50% upfront, 25% at midpoint, and 25% upon completion. We can discuss flexible arrangements based on your needs.
+          </p>
+        </div>
+
+        <div class="bg-background rounded-lg p-6 border border-border">
+          <h3 class="text-lg font-bold text-foreground mb-2">What's included in the support period?</h3>
+          <p class="text-muted-foreground">
+            Free support includes bug fixes, minor tweaks, and technical questions. It doesn't include new feature development, which would be quoted separately.
+          </p>
+        </div>
+
+        <div class="bg-background rounded-lg p-6 border border-border">
+          <h3 class="text-lg font-bold text-foreground mb-2">Can I change my project scope?</h3>
+          <p class="text-muted-foreground">
+            Of course! Projects evolve. We can adjust scope and timeline as needed, and I'll provide updated quotes for any significant changes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding bg-gradient-to-r from-blue-600 to-purple-700 text-white">
+    <div class="container-max text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Start Your Project?</h2>
+      <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+        Let's discuss your project requirements and find the perfect package for your needs.
+      </p>
+      <a href="/contact#contact" class="bg-white text-blue-600 font-bold px-8 py-3 rounded-lg hover:bg-blue-50 transition-all duration-200 inline-block">
+        Get a Quote
+      </a>
+    </div>
+  </section>
+</BaseLayout>

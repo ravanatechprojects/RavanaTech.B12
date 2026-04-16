@@ -1,0 +1,33 @@
+---
+import { Menu, X } from 'lucide-react';
+import MobileNav from './MobileNav';
+---
+
+<header class="sticky-nav border-b border-border">
+  <nav class="container-max py-4 flex items-center justify-between">
+    <!-- Logo -->
+    <a href="/" class="flex items-center gap-2">
+      <img src="https://cdn.b12.io/client_media/XMhGxskg/493e3065-3884-11f1-9d3c-0242ac110002-Ravana_Tech_Logo.png" alt="Ravana Tech Logo" class="h-10 w-auto" />
+      <span class="font-bold text-xl text-foreground hidden sm:inline">Ravana Tech</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden md:flex items-center gap-8">
+      <a href="/#hero" class="text-foreground hover:text-blue-500 transition-colors duration-200">Home</a>
+      <a href="/about#about" class="text-foreground hover:text-blue-500 transition-colors duration-200">About</a>
+      <a href="/services#services" class="text-foreground hover:text-blue-500 transition-colors duration-200">Services</a>
+      <a href="/projects#projects" class="text-foreground hover:text-blue-500 transition-colors duration-200">Projects</a>
+      <a href="/pricing" class="text-foreground hover:text-blue-500 transition-colors duration-200">Pricing</a>
+      <a href="/faq" class="text-foreground hover:text-blue-500 transition-colors duration-200">FAQ</a>
+      <a href="/contact#contact" class="text-foreground hover:text-blue-500 transition-colors duration-200">Contact</a>
+    </div>
+
+    <!-- Desktop Hire Me Button -->
+    <a href="/contact#contact" class="hidden md:inline-block btn-gradient">
+      Hire Me
+    </a>
+
+    <!-- Mobile Menu Toggle -->
+    <MobileNav client:load />
+  </nav>
+</header>

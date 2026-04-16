@@ -1,0 +1,150 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TestimonialCarousel from '../components/TestimonialCarousel';
+---
+
+<BaseLayout title="Client Testimonials - Ravana Tech">
+  <!-- Hero Section -->
+  <section class="section-padding bg-gradient-to-b from-background to-card">
+    <div class="container-max">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6 text-center">Client Testimonials</h1>
+      <p class="text-lg text-muted-foreground text-center max-w-2xl mx-auto">
+        Real feedback from real clients who trusted me with their projects
+      </p>
+    </div>
+  </section>
+
+  <!-- Testimonials Carousel Section -->
+  <section id="testimonials" class="section-padding bg-card">
+    <div class="container-max max-w-3xl">
+      <TestimonialCarousel client:load />
+    </div>
+  </section>
+
+  <!-- All Testimonials Grid -->
+  <section class="section-padding bg-background">
+    <div class="container-max">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">More Client Success Stories</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Testimonial 1 -->
+        <div class="bg-card rounded-lg p-8 border border-border">
+          <div class="flex gap-1 mb-6">
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+          </div>
+          <p class="text-foreground italic mb-6 text-lg">
+            "Professional and fast delivery. Highly recommended!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">S</div>
+            <div>
+              <h4 class="font-bold text-foreground">Sarah M.</h4>
+              <p class="text-sm text-muted-foreground">Startup Founder</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="bg-card rounded-lg p-8 border border-border">
+          <div class="flex gap-1 mb-6">
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+          </div>
+          <p class="text-foreground italic mb-6 text-lg">
+            "Built my business website exactly how I wanted. Great work!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">R</div>
+            <div>
+              <h4 class="font-bold text-foreground">Rajesh K.</h4>
+              <p class="text-sm text-muted-foreground">Business Owner</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="bg-card rounded-lg p-8 border border-border">
+          <div class="flex gap-1 mb-6">
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+          </div>
+          <p class="text-foreground italic mb-6 text-lg">
+            "Great communication and top-quality work. Really impressed!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">A</div>
+            <div>
+              <h4 class="font-bold text-foreground">Amelia T.</h4>
+              <p class="text-sm text-muted-foreground">E-commerce Owner</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="bg-card rounded-lg p-8 border border-border">
+          <div class="flex gap-1 mb-6">
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+            <span class="text-yellow-400">★</span>
+          </div>
+          <p class="text-foreground italic mb-6 text-lg">
+            "Affordable and reliable developer. Will definitely work together again."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-bold">P</div>
+            <div>
+              <h4 class="font-bold text-foreground">Priya D.</h4>
+              <p class="text-sm text-muted-foreground">Startup CTO</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work With Me Section -->
+  <section class="section-padding bg-card">
+    <div class="container-max text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Why Clients Love Working With Me</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+        <div class="bg-background rounded-lg p-8 border border-border">
+          <h3 class="text-xl font-bold mb-4 text-blue-500">✓ Quality Code</h3>
+          <p class="text-muted-foreground">Clean, maintainable, and well-documented code that scales with your business.</p>
+        </div>
+        <div class="bg-background rounded-lg p-8 border border-border">
+          <h3 class="text-xl font-bold mb-4 text-purple-500">✓ Clear Communication</h3>
+          <p class="text-muted-foreground">Regular updates, responsive to feedback, and always available when you need me.</p>
+        </div>
+        <div class="bg-background rounded-lg p-8 border border-border">
+          <h3 class="text-xl font-bold mb-4 text-pink-500">✓ On-Time Delivery</h3>
+          <p class="text-muted-foreground">Reliable project timelines and deadlines that you can count on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding bg-gradient-to-r from-blue-600 to-purple-700 text-white">
+    <div class="container-max text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Join These Success Stories?</h2>
+      <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+        Let's start your project and create your own success story.
+      </p>
+      <a href="/contact#contact" class="bg-white text-blue-600 font-bold px-8 py-3 rounded-lg hover:bg-blue-50 transition-all duration-200 inline-block">
+        Get In Touch
+      </a>
+    </div>
+  </section>
+</BaseLayout>

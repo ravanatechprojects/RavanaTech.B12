@@ -1,0 +1,283 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ExternalLink, Code2 } from 'lucide-react';
+---
+
+<BaseLayout title="Portfolio & Case Studies - Ravana Tech">
+  <!-- Hero Section -->
+  <section class="section-padding bg-gradient-to-b from-background to-card">
+    <div class="container-max">
+      <div class="mb-6 text-center">
+        <span class="inline-block px-4 py-2 bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-200 rounded-full text-sm font-semibold mb-4">
+          Concept / Demo Projects
+        </span>
+      </div>
+      <h1 class="text-4xl md:text-5xl font-bold mb-6 text-center">Concept Projects / Demo Work</h1>
+      <p class="text-lg text-muted-foreground text-center max-w-2xl mx-auto">
+        These are conceptual/demo projects created to showcase my skills and capabilities in web development
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Grid -->
+  <section id="projects" class="section-padding bg-card">
+    <div class="container-max">
+      <!-- Project 1: Pharmacy Management System -->
+      <div id="pharmacy-management" class="mb-20 bg-background rounded-lg overflow-hidden border border-border">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+          <img
+            src="https://cdn.b12.io/client_media/XMhGxskg/0a231ba3-37b7-11f1-b6fa-0242ac110002-jVXNyu_okdpGAmeaExKkV.jpg"
+            alt="Pharmacy Management System POS interface"
+            class="w-full h-80 object-cover"
+          />
+          <div class="p-8 flex flex-col justify-between">
+            <div>
+              <h2 class="text-3xl font-bold mb-3">Pharmacy Management System</h2>
+              <p class="text-lg text-muted-foreground mb-6">
+                A comprehensive point-of-sale and inventory management system for a pharmacy chain with 5+ locations.
+              </p>
+
+              <div class="mb-8">
+                <h4 class="font-bold text-foreground mb-4">Key Features:</h4>
+                <ul class="space-y-2">
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-blue-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Real-time POS system with receipt printing</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-blue-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Inventory management with stock alerts</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-blue-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Sales analytics and reporting</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-blue-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Multi-location management</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-blue-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Supplier and vendor management</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mb-6">
+                <h4 class="font-bold text-foreground mb-3">Tech Stack:</h4>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-200 rounded-full text-sm font-semibold">React</span>
+                  <span class="px-3 py-1 bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-200 rounded-full text-sm font-semibold">Node.js</span>
+                  <span class="px-3 py-1 bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-200 rounded-full text-sm font-semibold">MongoDB</span>
+                  <span class="px-3 py-1 bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-200 rounded-full text-sm font-semibold">Express</span>
+                  <span class="px-3 py-1 bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-200 rounded-full text-sm font-semibold">REST API</span>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <button class="btn-gradient text-sm">View Live Project</button>
+                <button class="btn-gradient-outline text-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: E-commerce Fashion Store -->
+      <div id="ecommerce-fashion" class="mb-20 bg-background rounded-lg overflow-hidden border border-border">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+          <div class="p-8 flex flex-col justify-between md:order-2">
+            <div>
+              <h2 class="text-3xl font-bold mb-3">E-commerce Fashion Store</h2>
+              <p class="text-lg text-muted-foreground mb-6">
+                A modern, mobile-first e-commerce platform for a fashion boutique with online payment integration.
+              </p>
+
+              <div class="mb-8">
+                <h4 class="font-bold text-foreground mb-4">Key Features:</h4>
+                <ul class="space-y-2">
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-purple-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Product catalog with search and filters</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-purple-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Secure payment gateway (Stripe)</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-purple-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Admin dashboard for product management</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-purple-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Order tracking and customer accounts</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-purple-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Inventory management system</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mb-6">
+                <h4 class="font-bold text-foreground mb-3">Tech Stack:</h4>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-200 rounded-full text-sm font-semibold">Next.js</span>
+                  <span class="px-3 py-1 bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-200 rounded-full text-sm font-semibold">Stripe</span>
+                  <span class="px-3 py-1 bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-200 rounded-full text-sm font-semibold">PostgreSQL</span>
+                  <span class="px-3 py-1 bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-200 rounded-full text-sm font-semibold">Tailwind</span>
+                  <span class="px-3 py-1 bg-purple-100 dark:bg-purple-950 text-purple-700 dark:text-purple-200 rounded-full text-sm font-semibold">Vercel</span>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <button class="btn-gradient text-sm">View Live Project</button>
+                <button class="btn-gradient-outline text-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+          <img
+            src="https://cdn.b12.io/client_media/XMhGxskg/0a1f0b23-37b7-11f1-b161-0242ac110002-GX5vM4BNvL1mMqhLLmfNq.jpg"
+            alt="E-commerce fashion store product page"
+            class="w-full h-80 object-cover md:order-1"
+          />
+        </div>
+      </div>
+
+      <!-- Project 3: Construction Company Website -->
+      <div class="mb-20 bg-background rounded-lg overflow-hidden border border-border">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+          <img
+            src="https://cdn.b12.io/client_media/XMhGxskg/0a01217d-37b7-11f1-b8d4-0242ac110002-syNOUiKSxmfVtLlAXFreP.jpg"
+            alt="Construction company website portfolio"
+            class="w-full h-80 object-cover"
+          />
+          <div class="p-8 flex flex-col justify-between">
+            <div>
+              <h2 class="text-3xl font-bold mb-3">Construction Company Website</h2>
+              <p class="text-lg text-muted-foreground mb-6">
+                A professional corporate website showcasing services, portfolio, and client testimonials for a construction firm.
+              </p>
+
+              <div class="mb-8">
+                <h4 class="font-bold text-foreground mb-4">Key Features:</h4>
+                <ul class="space-y-2">
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-green-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Service showcase with detailed descriptions</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-green-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Project portfolio gallery</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-green-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Client testimonials section</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-green-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Contact form and inquiry system</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-green-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">SEO optimized for local search</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mb-6">
+                <h4 class="font-bold text-foreground mb-3">Tech Stack:</h4>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-green-100 dark:bg-green-950 text-green-700 dark:text-green-200 rounded-full text-sm font-semibold">Astro</span>
+                  <span class="px-3 py-1 bg-green-100 dark:bg-green-950 text-green-700 dark:text-green-200 rounded-full text-sm font-semibold">React</span>
+                  <span class="px-3 py-1 bg-green-100 dark:bg-green-950 text-green-700 dark:text-green-200 rounded-full text-sm font-semibold">Tailwind</span>
+                  <span class="px-3 py-1 bg-green-100 dark:bg-green-950 text-green-700 dark:text-green-200 rounded-full text-sm font-semibold">NetlifyForms</span>
+                  <span class="px-3 py-1 bg-green-100 dark:bg-green-950 text-green-700 dark:text-green-200 rounded-full text-sm font-semibold">Netlify</span>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <button class="btn-gradient text-sm">View Live Project</button>
+                <button class="btn-gradient-outline text-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4: Restaurant Ordering System -->
+      <div class="bg-background rounded-lg overflow-hidden border border-border">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+          <div class="p-8 flex flex-col justify-between md:order-2">
+            <div>
+              <h2 class="text-3xl font-bold mb-3">Restaurant Ordering System</h2>
+              <p class="text-lg text-muted-foreground mb-6">
+                A mobile-friendly online ordering platform for a restaurant chain with kitchen management system.
+              </p>
+
+              <div class="mb-8">
+                <h4 class="font-bold text-foreground mb-4">Key Features:</h4>
+                <ul class="space-y-2">
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-orange-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Mobile-responsive menu interface</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-orange-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Real-time order tracking</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-orange-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Kitchen management dashboard</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-orange-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Payment integration</span>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <Code2 class="w-4 h-4 text-orange-500 mt-1 flex-shrink-0" />
+                    <span class="text-foreground">Customer review system</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mb-6">
+                <h4 class="font-bold text-foreground mb-3">Tech Stack:</h4>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-orange-100 dark:bg-orange-950 text-orange-700 dark:text-orange-200 rounded-full text-sm font-semibold">React Native</span>
+                  <span class="px-3 py-1 bg-orange-100 dark:bg-orange-950 text-orange-700 dark:text-orange-200 rounded-full text-sm font-semibold">Node.js</span>
+                  <span class="px-3 py-1 bg-orange-100 dark:bg-orange-950 text-orange-700 dark:text-orange-200 rounded-full text-sm font-semibold">Firebase</span>
+                  <span class="px-3 py-1 bg-orange-100 dark:bg-orange-950 text-orange-700 dark:text-orange-200 rounded-full text-sm font-semibold">Socket.io</span>
+                  <span class="px-3 py-1 bg-orange-100 dark:bg-orange-950 text-orange-700 dark:text-orange-200 rounded-full text-sm font-semibold">Stripe</span>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <button class="btn-gradient text-sm">View Live Project</button>
+                <button class="btn-gradient-outline text-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+          <img
+            src="https://cdn.b12.io/client_media/XMhGxskg/09fa91e9-37b7-11f1-83bd-0242ac110002-V_3EEGwiTLV8n9DSiaTn1.jpg"
+            alt="Restaurant ordering system mobile interface"
+            class="w-full h-80 object-cover md:order-1"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding bg-gradient-to-r from-blue-600 to-purple-700 text-white">
+    <div class="container-max text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Start Your Project?</h2>
+      <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+        Let's discuss your project requirements and create something extraordinary together.
+      </p>
+      <a href="/contact#contact" class="bg-white text-blue-600 font-bold px-8 py-3 rounded-lg hover:bg-blue-50 transition-all duration-200 inline-block">
+        Get In Touch
+      </a>
+    </div>
+  </section>
+</BaseLayout>

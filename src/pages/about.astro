@@ -1,0 +1,192 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CheckCircle2, Award, Zap } from 'lucide-react';
+---
+
+<BaseLayout title="About Ravana Tech - Web Developer from Sri Lanka">
+  <!-- Hero Section -->
+  <section class="section-padding bg-gradient-to-b from-background to-card">
+    <div class="container-max">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6 text-center">About Ravana Tech</h1>
+      <p class="text-lg text-muted-foreground text-center max-w-2xl mx-auto">
+        Freelance Web Developer creating modern, fast, and clean websites for businesses
+      </p>
+    </div>
+  </section>
+
+  <!-- Personal Intro Section -->
+  <section id="about" class="section-padding bg-card">
+    <div class="container-max">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <img
+            src="https://cdn.b12.io/client_media/XMhGxskg/09c2d832-37b7-11f1-9ba1-0242ac110002-pTxhQJURs8SqG3Cy14Ki_.jpg"
+            alt="Modern dashboard interface representing technical expertise"
+            class="w-full rounded-lg shadow-2xl"
+          />
+        </div>
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold mb-6">My Journey as a Web Developer</h2>
+          <p class="text-lg text-muted-foreground mb-4 leading-relaxed">
+            I'm a passionate web developer starting my professional journey with a strong commitment to learning and growth. I focus on building modern, fast, and clean websites that help businesses succeed online. Every project is an opportunity to improve my craft and deliver real value to clients.
+          </p>
+          <p class="text-lg text-muted-foreground mb-4 leading-relaxed">
+            I specialize in creating beautiful, responsive websites that are optimized for performance and user experience. I believe in honest communication, realistic timelines, and delivering quality work at affordable prices. I'm transparent about my experience level and committed to continuous improvement.
+          </p>
+          <p class="text-lg text-muted-foreground mb-6 leading-relaxed">
+            Based in Sri Lanka, I work with startups and small businesses globally. I'm passionate about clean code, performance, and building solutions that help your business grow. My commitment is to be your reliable partner, delivering honest work with integrity and dedication.
+          </p>
+          <a href="/contact#contact" class="btn-gradient inline-block">Let's Work Together</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Experience Section -->
+  <section class="section-padding bg-background">
+    <div class="container-max">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Technical Skills & Experience</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <!-- Frontend -->
+        <div class="bg-card rounded-lg p-8 border border-border">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 bg-blue-100 dark:bg-blue-950 rounded-lg flex items-center justify-center">
+              <Zap class="w-6 h-6 text-blue-600 dark:text-blue-400" />
+            </div>
+            <h3 class="text-2xl font-bold">Frontend Development</h3>
+          </div>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">HTML5, CSS3, JavaScript (ES6+)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">React & Next.js</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Tailwind CSS & UI Frameworks</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Responsive & Mobile-First Design</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Performance Optimization & SEO</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Backend Basics -->
+        <div class="bg-card rounded-lg p-8 border border-border">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 bg-purple-100 dark:bg-purple-950 rounded-lg flex items-center justify-center">
+              <Award class="w-6 h-6 text-purple-600 dark:text-purple-400" />
+            </div>
+            <h3 class="text-2xl font-bold">Backend Basics</h3>
+          </div>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Node.js & Express (basic support)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Contact forms & email integration</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Form validation & handling</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Third-Party API Integration</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <CheckCircle2 class="w-5 h-5 text-purple-500 mt-0.5 flex-shrink-0" />
+              <span class="text-foreground">Git & Version Control</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Additional Tools -->
+      <div class="mt-12 bg-card rounded-lg p-8 border border-border">
+        <h3 class="text-2xl font-bold mb-6">Tools & Platforms</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="text-center">
+            <p class="font-semibold text-foreground mb-2">Version Control</p>
+            <p class="text-muted-foreground text-sm">Git & GitHub</p>
+          </div>
+          <div class="text-center">
+            <p class="font-semibold text-foreground mb-2">Deployment</p>
+            <p class="text-muted-foreground text-sm">Vercel, Heroku, AWS</p>
+          </div>
+          <div class="text-center">
+            <p class="font-semibold text-foreground mb-2">Design Tools</p>
+            <p class="text-muted-foreground text-sm">Figma, Adobe XD</p>
+          </div>
+          <div class="text-center">
+            <p class="font-semibold text-foreground mb-2">Testing</p>
+            <p class="text-muted-foreground text-sm">Jest, React Testing</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Philosophy Section -->
+  <section class="section-padding bg-card">
+    <div class="container-max">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">My Work Philosophy</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center mx-auto mb-6">
+            <CheckCircle2 class="w-8 h-8 text-white" />
+          </div>
+          <h3 class="text-xl font-bold mb-4">Reliability</h3>
+          <p class="text-muted-foreground">
+            You can count on me to deliver quality work on time. I take deadlines seriously and communicate proactively about progress and any challenges.
+          </p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center mx-auto mb-6">
+            <Zap class="w-8 h-8 text-white" />
+          </div>
+          <h3 class="text-xl font-bold mb-4">Communication</h3>
+          <p class="text-muted-foreground">
+            Clear communication is key to successful projects. I keep you informed every step of the way and am always open to feedback and revisions.
+          </p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center mx-auto mb-6">
+            <Award class="w-8 h-8 text-white" />
+          </div>
+          <h3 class="text-xl font-bold mb-4">Business Outcomes</h3>
+          <p class="text-muted-foreground">
+            Technology should drive real business value. I focus on solutions that not only work technically but also help you achieve your goals.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding bg-gradient-to-r from-blue-600 to-purple-700 text-white">
+    <div class="container-max text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">Let's Create Something Amazing Together</h2>
+      <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+        I'm excited to learn about your project and discuss how I can help bring your vision to life.
+      </p>
+      <a href="/contact#contact" class="bg-white text-blue-600 font-bold px-8 py-3 rounded-lg hover:bg-blue-50 transition-all duration-200 inline-block">
+        Get In Touch
+      </a>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,84 @@
+---
+import { Mail, Phone, MapPin, Github, Linkedin, Facebook, Twitter } from 'lucide-react';
+import B12Link from './B12Link.astro';
+---
+
+<footer class="bg-card border-t border-border">
+  <div class="container-max section-padding">
+    <!-- Main Footer Content -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+      <!-- Brand Section -->
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-2">
+          <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
+            <span class="text-white font-bold text-lg">RT</span>
+          </div>
+          <h3 class="font-bold text-lg text-foreground">Ravana Tech</h3>
+        </div>
+        <p class="text-muted-foreground text-sm">Full Stack Developer • Problem Solver • Tech Partner</p>
+        <a href="/cv.pdf" class="inline-flex items-center gap-2 btn-gradient-outline text-sm w-fit">
+          Download CV
+        </a>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="flex flex-col gap-4">
+        <h4 class="font-bold text-foreground">Contact</h4>
+        <div class="flex items-start gap-3 text-sm text-muted-foreground hover:text-blue-500 transition-colors">
+          <Mail class="w-5 h-5 mt-0.5 flex-shrink-0" />
+          <a href="mailto:info.ravanatech@gmail.com">info.ravanatech@gmail.com</a>
+        </div>
+        <div class="flex items-start gap-3 text-sm text-muted-foreground hover:text-blue-500 transition-colors">
+          <Phone class="w-5 h-5 mt-0.5 flex-shrink-0" />
+          <a href="tel:+94726387050">+94 72 638 7050</a>
+        </div>
+        <div class="flex items-start gap-3 text-sm text-muted-foreground">
+          <MapPin class="w-5 h-5 mt-0.5 flex-shrink-0" />
+          <div>
+            <p>6A, U. L. L. Perera Mawatha</p>
+            <p>Tudella, Ja-Ela, Sri Lanka</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="flex flex-col gap-4">
+        <h4 class="font-bold text-foreground">Quick Links</h4>
+        <div class="flex flex-col gap-2 text-sm">
+          <a href="/#hero" class="text-muted-foreground hover:text-blue-500 transition-colors">Home</a>
+          <a href="/about#about" class="text-muted-foreground hover:text-blue-500 transition-colors">About</a>
+          <a href="/services#services" class="text-muted-foreground hover:text-blue-500 transition-colors">Services</a>
+          <a href="/projects#projects" class="text-muted-foreground hover:text-blue-500 transition-colors">Projects</a>
+          <a href="/contact#contact" class="text-muted-foreground hover:text-blue-500 transition-colors">Contact</a>
+        </div>
+      </div>
+
+      <!-- Social Links -->
+      <div class="flex flex-col gap-4">
+        <h4 class="font-bold text-foreground">Follow</h4>
+        <div class="flex gap-4">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-secondary rounded-lg flex items-center justify-center text-foreground hover:bg-blue-500 hover:text-white transition-colors">
+            <Facebook class="w-5 h-5" />
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-secondary rounded-lg flex items-center justify-center text-foreground hover:bg-blue-500 hover:text-white transition-colors">
+            <Linkedin class="w-5 h-5" />
+          </a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-secondary rounded-lg flex items-center justify-center text-foreground hover:bg-blue-500 hover:text-white transition-colors">
+            <Twitter class="w-5 h-5" />
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-secondary rounded-lg flex items-center justify-center text-foreground hover:bg-blue-500 hover:text-white transition-colors">
+            <Github class="w-5 h-5" />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-border pt-8 flex flex-col gap-6">
+      <div class="text-sm text-muted-foreground text-center">
+        <p>&copy; 2026 Ravana Tech. All rights reserved. | Freelance Full Stack Developer</p>
+      </div>
+      <B12Link />
+    </div>
+  </div>
+</footer>
